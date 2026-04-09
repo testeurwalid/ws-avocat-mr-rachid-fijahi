@@ -1,179 +1,168 @@
-<!DOCTYPE html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="generator" content="WebStudio SiteGen 8.2.0"><title>Avocat Mr Rachid Fijahi — avocat à Settat</title><meta name="description" content="Conseil, rédaction, et accompagnement: une ligne claire dès le départ à Settat."><meta property="og:title" content="Avocat Mr Rachid Fijahi — avocat à Settat"><meta property="og:description" content="Conseil, rédaction, et accompagnement: une ligne claire dès le départ à Settat."><meta property="og:image" content="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepsLfuA3n6sBP5Ja8Y-kCyxXgvBVzZX4kRvTTHFZjLUc65Zp9R_jxMAxNhTXwwlMOxnuvdqWoH3mifK4lGou0775rSQ4JB5XNIqvKC9mJGDW36t47BSungGQJvQNmBv1Ay6BVdbLcOAv1bL=w1200-h800-p-k-no"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><style>@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:wght@400;600;700&family=Space+Grotesk:wght@400;600;700&display=swap");</style><style>:root{--bg:#0A0F1E;--fg:#F4F6FF;--mut:rgba(244,246,255,.62);--line:rgba(244,246,255,.12);--acc:#60A5FA;--acc2:#C9A96E;--card:rgba(96,165,250,.08);--fh:'IBM Plex Serif', ui-serif, Georgia, serif;--fb:'Space Grotesk', ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;--r:22px;}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:radial-gradient(1000px 520px at 15% 10%, rgba(201,169,110,.12), transparent 60%),var(--bg);color:var(--fg);font-family:var(--fb);-webkit-font-smoothing:antialiased}
-
-header{position:fixed;inset:0 0 auto 0;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 6vw;z-index:60;transition:all .25s}
-header.sc{background:rgba(7,11,20,.80);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
-.logo{font-family:var(--fh);text-decoration:none;font-size:16px;letter-spacing:.06em;text-transform:uppercase}
-.burger{display:none;gap:6px;flex-direction:column;background:transparent;border:0;padding:8px;cursor:pointer}
-.burger span{width:22px;height:2px;background:var(--fg);border-radius:2px;opacity:.85}
-.nav{display:flex;align-items:center;gap:10px}
-.nav a{text-decoration:none;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut);padding:10px 10px;border-radius:999px;transition:all .2s}
-.nav a:hover{color:var(--fg);background:rgba(255,255,255,.06)}
-.nav .navcta{background:var(--acc);color:#070B14;font-weight:950}
-
-.hero{min-height:100vh;padding:128px 6vw 66px;display:grid;grid-template-columns:1.05fr .95fr;gap:18px;align-items:end}
-.k{letter-spacing:.22em;text-transform:uppercase;font-size:12px;color:var(--mut)}
-.h1{font-family:var(--fh);font-size:clamp(44px,5.6vw,78px);line-height:.98;margin:14px 0 10px}
-.sub{color:var(--mut);line-height:1.85;max-width:70ch}
-
-.panel{border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
-.panel b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc2)}
-.panel p{margin:10px 0 0;color:var(--mut);line-height:1.85}
-
-section{padding:76px 6vw;border-top:1px solid var(--line)}
-.wrap{max-width:1240px;margin:0 auto}
-.h2{font-family:var(--fh);font-size:clamp(26px,3vw,46px);margin:0 0 10px}
-.p{color:var(--mut);line-height:1.85;max-width:74ch}
-
-.cards{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:22px}
-.card{grid-column:span 4;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:22px;padding:16px}
-.card b{display:block;font-size:14px}
-.card p{margin:8px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
-.card .m{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
-.pill{border:1px solid var(--line);border-radius:999px;padding:7px 10px;color:var(--mut);font-size:12px;background:rgba(0,0,0,.14)}
-
-.steps{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:22px}
-.step{grid-column:span 3;border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(0,0,0,.18)}
-.step b{display:block;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
-.step p{margin:8px 0 0;color:var(--mut);line-height:1.8;font-size:13px}
-
-.faqs{display:grid;gap:10px;margin-top:14px}
-.faq{border:1px solid var(--line);border-radius:22px;overflow:hidden;background:rgba(0,0,0,.18)}
-.faq-q{width:100%;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;background:transparent;border:0;color:var(--fg);padding:14px 16px;cursor:pointer;font-weight:900;letter-spacing:.06em}
-.faq-q i{font-style:normal;color:var(--mut)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .25s ease}
-.faq-a>div{padding:0 16px 16px;color:var(--mut);line-height:1.8;font-size:13px}
-
-.contact{display:grid;grid-template-columns:1.1fr .9fr;gap:12px;margin-top:22px}
-.box{border:1px solid var(--line);border-radius:22px;padding:16px;background:rgba(255,255,255,.03)}
-.box a{color:var(--fg)}
-.btn{display:inline-block;margin-top:12px;background:var(--acc);color:#070B14;text-decoration:none;padding:12px 14px;border-radius:16px;font-weight:950}
-
-[data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
-[data-reveal].in{opacity:1;transform:none}
-
-@media (max-width: 980px){
-  .hero{grid-template-columns:1fr;}
-  .cards .card{grid-column:span 6}
-  .steps .step{grid-column:span 6}
-  .contact{grid-template-columns:1fr;}
+<!DOCTYPE html>
+<html lang='fr'>
+<head>
+<meta charset='UTF-8'>
+<meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>Avocat Mr Rachid Fijahi &#8212; Avocat &#224; Settat</title>
+<meta name='description' content='Avocat Mr Rachid Fijahi &#224; Settat. Expert avocat ? Settat'>
+<meta name='theme-color' content='#0059b3'>
+<link rel='preconnect' href='https://fonts.googleapis.com'>
+<link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@300;400;600;700&display=swap'>
+:root{--acc:#0059b3}
+<style>
+:root{--acc:#0059b3;--bg:#000000;--txt:#ffffff;--mut:rgba(245,240,238,0.45);--surf:rgba(255,255,255,0.04);
+--fh:'Fraunces',Georgia,serif;--fb:'Avenir Next',sans-serif}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--bg);color:var(--txt);overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+#main-nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:20px 5%;display:flex;justify-content:space-between;align-items:center;transition:.3s;background:linear-gradient(var(--bg),transparent)}
+#main-nav.scrolled{background:var(--bg);padding:14px 5%}
+.nav-logo{font-family:var(--fh);font-size:1.1rem;letter-spacing:3px;text-transform:uppercase}
+.nav-logo span{color:var(--acc)}
+.nav-links{display:flex;gap:28px;align-items:center}
+.nav-links a{font-size:.72rem;letter-spacing:2px;text-transform:uppercase;opacity:.7;transition:.2s}
+.nav-links a:hover{opacity:1;color:var(--acc)}
+.nav-cta{background:var(--acc);color:#000;padding:10px 22px;font-size:.72rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;border:none;cursor:pointer;font-family:var(--fb)}
+.hero{height:100vh;display:grid;grid-template-columns:1fr 1fr}
+.hero-img img{width:100%;height:100%;object-fit:cover;filter:brightness(.65);display:block}
+.hero-content{display:flex;flex-direction:column;justify-content:flex-end;padding:80px 60px;background:var(--bg)}
+.eyebrow{font-size:.63rem;letter-spacing:5px;text-transform:uppercase;color:var(--acc);margin-bottom:16px}
+h1{font-family:var(--fh);font-size:clamp(2.5rem,5vw,5rem);font-weight:900;line-height:1.05;margin-bottom:20px}
+h1 em{color:var(--acc);font-style:normal}
+.hero-sub{font-size:1rem;line-height:1.8;color:var(--mut);max-width:420px;margin-bottom:40px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{background:var(--acc);color:#000;padding:15px 32px;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;font-weight:700;cursor:pointer;border:none;font-family:var(--fb);transition:.2s}
+.btn-primary:hover{opacity:.85}
+.btn-secondary{border:1px solid var(--mut);color:var(--txt);padding:15px 32px;font-size:.78rem;letter-spacing:2px;text-transform:uppercase;background:none;cursor:pointer;font-family:var(--fb);transition:.2s}
+.btn-secondary:hover{border-color:var(--acc)}
+.ticker-wrap{background:var(--acc);padding:13px;overflow:hidden}
+.ticker-inner{display:flex;animation:tick 30s linear infinite;white-space:nowrap;width:max-content}
+.ticker-inner span{padding:0 36px;font-size:.63rem;font-weight:800;letter-spacing:4px;text-transform:uppercase;color:#000}
+@keyframes tick{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+.services{padding:90px 5%}
+.sec-head{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:56px;border-bottom:1px solid var(--surf);padding-bottom:28px}
+.sec-label{font-size:.63rem;letter-spacing:5px;text-transform:uppercase;color:var(--acc)}
+.sec-title{font-family:var(--fh);font-size:clamp(2rem,4vw,3.5rem);font-weight:700;margin-top:8px}
+.svc-item{display:grid;grid-template-columns:80px 1fr;gap:28px;padding:28px 0;border-bottom:1px solid var(--surf)}
+.svc-item:last-child{border-bottom:none}
+.svc-n{font-family:var(--fh);font-size:3.5rem;font-weight:900;color:var(--surf);line-height:1;border:1px solid var(--surf);display:flex;align-items:center;justify-content:center}
+.svc-body h3{font-family:var(--fh);font-size:1.2rem;font-weight:700;margin-bottom:8px}
+.svc-body p{font-size:.9rem;line-height:1.8;color:var(--mut)}
+.svc-p{display:inline-block;margin-top:10px;font-size:.75rem;font-weight:700;color:var(--acc);letter-spacing:1px}
+.stats-band{display:grid;grid-template-columns:repeat(4,1fr);background:var(--acc)}
+.stat-item{padding:48px 36px;border-right:1px solid rgba(0,0,0,.15)}
+.stat-item:last-child{border-right:none}
+.stat-v{font-family:var(--fh);font-size:3.2rem;font-weight:900;color:#000;line-height:1}
+.stat-l{font-size:.63rem;letter-spacing:3px;text-transform:uppercase;color:rgba(0,0,0,.6);margin-top:8px}
+.temos{padding:90px 5%;background:var(--surf)}
+.temo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:56px}
+.temo-card{background:var(--bg);padding:36px}
+.temo-stars{color:var(--acc);font-size:1rem;letter-spacing:4px;margin-bottom:18px}
+.temo-card p{font-family:var(--fh);font-size:1.05rem;font-style:italic;line-height:1.8;margin-bottom:20px}
+.temo-auth{font-size:.72rem;letter-spacing:2px;text-transform:uppercase;color:var(--mut)}
+.cta-band{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:90px 5%;gap:60px}
+.cta-text{font-family:var(--fh);font-size:clamp(2rem,4vw,3.5rem);font-weight:700;line-height:1.2}
+.cta-text em{color:var(--acc);font-style:normal}
+.cta-info{display:flex;flex-direction:column;gap:20px}
+.cta-tel{font-size:1.8rem;font-family:var(--fh);color:var(--acc)}
+.cta-addr{font-size:.9rem;line-height:1.8;color:var(--mut)}
+.contact{padding:90px 5%;background:var(--surf)}
+.contact-form{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:760px}
+.form-inp{background:var(--bg);border:1px solid rgba(255,255,255,.08);color:var(--txt);padding:15px 18px;font-size:.9rem;font-family:var(--fb);outline:none;transition:.2s;width:100%}
+.form-inp:focus{border-color:var(--acc)}
+.form-full{grid-column:1/-1}
+footer{padding:56px 5%;display:grid;grid-template-columns:repeat(4,1fr);gap:48px;border-top:1px solid var(--surf)}
+.footer-brand{font-family:var(--fh);font-size:1.4rem;margin-bottom:10px}
+.footer-desc{font-size:.85rem;color:var(--mut);line-height:1.8}
+footer h4{font-size:.63rem;letter-spacing:3px;text-transform:uppercase;color:var(--acc);margin-bottom:18px}
+footer a{display:block;font-size:.85rem;color:var(--mut);margin-bottom:9px;transition:.2s}
+footer a:hover{color:var(--txt)}
+.footer-copy{grid-column:1/-1;border-top:1px solid var(--surf);padding-top:28px;font-size:.75rem;color:var(--mut);display:flex;justify-content:space-between}
+.wa-btn{position:fixed;bottom:28px;right:28px;z-index:9999;width:56px;height:56px;
+background:#25D366;border-radius:50%;display:flex;align-items:center;justify-content:center;
+box-shadow:0 4px 20px rgba(37,211,102,.5);animation:wpulse 2s infinite;text-decoration:none}
+.loading-screen,.ws-loader{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:#05070d;color:#fff;z-index:99999;font:700 12px/1 Inter,sans-serif;letter-spacing:.24em;text-transform:uppercase}
+.hidden{opacity:0;pointer-events:none;transition:opacity .35s ease}
+@keyframes wpulse{0%,100%{box-shadow:0 4px 20px rgba(37,211,102,.4)}50%{box-shadow:0 4px 40px rgba(37,211,102,.65)}}
+@media(max-width:768px){
+  .hero{grid-template-columns:1fr}.hero-img{height:50vh}.hero-content{padding:40px 5%}
+  .services,.temos,.cta-band,.contact{padding:60px 5%}
+  .stats-band{grid-template-columns:1fr 1fr}.stat-item{padding:28px 20px}
+  .contact-form,.temo-grid,.cta-band{grid-template-columns:1fr}
+  footer{grid-template-columns:1fr 1fr;padding:40px 5%}.nav-links{display:none}
+  #main-nav{padding:16px 5%}
 }
-@media (max-width: 720px){
-  .burger{display:flex}
-  .nav{position:fixed;inset:70px 12px auto 12px;display:none;flex-direction:column;align-items:stretch;background:rgba(7,11,20,.88);backdrop-filter:blur(18px);border:1px solid var(--line);border-radius:18px;padding:12px}
-  .nav.open{display:flex}
-  .cards .card{grid-column:span 12}
-  .steps .step{grid-column:span 12}
-}
-
-[data-reveal]{opacity:1;transform:none}
-.js [data-reveal]{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
-.js [data-reveal].in{opacity:1;transform:none}
-</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Avocat Mr Rachid Fijahi", "address": {"@type": "PostalAddress", "streetAddress": "Rue lala aicha, N39 39Rue lala aicha, Settat 26000", "addressLocality": "Settat", "addressCountry": "MA"}, "telephone": "+212668128228"}</script></head><body id="top"><header><a class="logo" href="#top">Avocat Mr Rachid Fijahi</a><button class="burger" data-burger aria-label="Menu" aria-expanded="false"><span></span><span></span></button><nav class="nav" data-nav><a href="#methode">Approche</a><a href="#domaines">Expertises</a><a href="#cabinet">Cabinet</a><a href="#faq">FAQ</a><a href="#contact">RDV</a><a class="navcta" href="#contact">Contact</a></nav></header><section class="hero"><div><div class="k">avocat · Settat</div><h1 class="h1" data-reveal>Rigueur &amp; confidentialité</h1><p class="sub" data-reveal>Conseil, rédaction, et accompagnement: une ligne claire dès le départ à Settat.</p></div><div class="panel" data-reveal><img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepsLfuA3n6sBP5Ja8Y-kCyxXgvBVzZX4kRvTTHFZjLUc65Zp9R_jxMAxNhTXwwlMOxnuvdqWoH3mifK4lGou0775rSQ4JB5XNIqvKC9mJGDW36t47BSungGQJvQNmBv1Ay6BVdbLcOAv1bL=w1200-h800-p-k-no" alt="Avocat Mr Rachid Fijahi" data-fb="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=1400&amp;q=85&amp;auto=format&amp;fit=crop|data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20width=%271600%27%20height=%271000%27%3E%3Cdefs%3E%3ClinearGradient%20id=%27g%27%20x1=%270%27%20y1=%270%27%20x2=%271%27%20y2=%271%27%3E%3Cstop%20offset=%270%27%20stop-color=%27#1f5403%27/%3E%3Cstop%20offset=%270.55%27%20stop-color=%27#68ae6f%27/%3E%3Cstop%20offset=%271%27%20stop-color=%27#0be29b%27/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect%20width=%271600%27%20height=%271000%27%20fill=%27url(#g)%27/%3E%3Ccircle%20cx=%271260%27%20cy=%27220%27%20r=%27280%27%20fill=%27rgba(255,255,255,.16)%27/%3E%3Ccircle%20cx=%27320%27%20cy=%27820%27%20r=%27360%27%20fill=%27rgba(0,0,0,.18)%27/%3E%3Ctext%20x=%2780%27%20y=%27140%27%20fill=%27rgba(255,255,255,.85)%27%20font-size=%2764%27%20font-family=%27ui-sans-serif,system-ui%27%20font-weight=%27800%27%3EAvocat%20Mr%20Rachid%20Fijahi%3C/text%3E%3C/svg%3E" loading="lazy" decoding="async" style="width:100%;height:240px;object-fit:cover;border-radius:16px;border:1px solid var(--line);display:block;margin-bottom:12px"><b>Positionnement</b><p>Avocat Mr Rachid Fijahi à Settat — avocat. Une approche simple: écouter, expliquer, puis agir avec précision.</p><a class="btn" href="#contact">Prendre contact</a></div></section><section id="domaines"><div class="wrap"><h2 class="h2">Domaines</h2><p class="p">Des domaines clairs, et une exécution rigoureuse.</p><div class="cards"><article class="card" data-reveal><b>Analyse</b><p>Comprendre le dossier et cadrer l&#x27;objectif.</p><div class="m"><span class="pill">Clair</span><span class="pill">Settat</span></div></article><article class="card" data-reveal><b>Stratégie</b><p>Plan d&#x27;action réaliste et défendable.</p><div class="m"><span class="pill">Solide</span><span class="pill">Settat</span></div></article><article class="card" data-reveal><b>Rédaction</b><p>Documents, contrats, courriers.</p><div class="m"><span class="pill">Rigoureux</span><span class="pill">Settat</span></div></article><article class="card" data-reveal><b>Représentation</b><p>Accompagnement sur les démarches.</p><div class="m"><span class="pill">Suivi</span><span class="pill">Settat</span></div></article><article class="card" data-reveal><b>Conseil entreprise</b><p>Cadre et décisions utiles.</p><div class="m"><span class="pill">PME</span><span class="pill">Settat</span></div></article><article class="card" data-reveal><b>Confidentialité</b><p>Discrétion totale.</p><div class="m"><span class="pill">OK</span><span class="pill">Settat</span></div></article></div></div></section><section id="methode"><div class="wrap"><h2 class="h2">Méthode</h2><p class="p">Une méthode simple: cadrer, prouver, agir, puis suivre.</p><div class="steps"><div class="step" data-reveal><b>Étape 1</b><p><strong>Analyse</strong> — Comprendre le dossier et l&#x27;objectif réel.</p></div><div class="step" data-reveal><b>Étape 2</b><p><strong>Stratégie</strong> — Plan d&#x27;action, risques, options.</p></div><div class="step" data-reveal><b>Étape 3</b><p><strong>Rédaction</strong> — Documents et échanges cadrés.</p></div><div class="step" data-reveal><b>Étape 4</b><p><strong>Suivi</strong> — Points réguliers jusqu&#x27;à clôture.</p></div></div></div></section><section id="cabinet"><div class="wrap"><h2 class="h2">Cabinet</h2><p class="p">Confidentialité, disponibilité, et une communication claire à chaque étape.</p><div class="cards"><div class="card" data-reveal><b>Rigueur</b><p>Chaque action est justifiée, documentée et cadrée.</p></div><div class="card" data-reveal><b>Clarté</b><p>Vous savez où vous allez: étapes, risques, options.</p></div><div class="card" data-reveal><b>Discrétion</b><p>Vos informations restent protégées, sans compromis.</p></div></div></div></section><section id="faq"><div class="wrap"><h2 class="h2">FAQ</h2><div class="faqs"><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Première consultation ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Selon le dossier. Le cadre est annoncé avant toute mission.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Déroulé ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Analyse, stratégie, exécution, puis suivi. Un point clair à chaque étape.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Entreprises ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Oui, PME et indépendants. Services adaptés selon secteur.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Confidentialité ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Totale. Vos informations sont traitées avec discrétion et rigueur.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Délai ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Un délai réaliste est donné après analyse.</div></div></div><div class="faq" data-acc-item data-reveal><button class="faq-q" data-acc type="button"><span>Honoraires ?</span><i>+</i></button><div class="faq-a" data-acc-panel><div>Transparents, annoncés dès le début. Aucun coût caché.</div></div></div></div></div></section><section id="contact"><div class="wrap"><h2 class="h2">Contact</h2><div class="contact"><div class="box" data-reveal><b>Avocat Mr Rachid Fijahi</b><div style="margin-top:8px;color:var(--mut);line-height:1.8">Rue lala aicha, N39 39Rue lala aicha, Settat 26000<br>Settat</div><div style="margin-top:10px">📞 <a href="tel:+212668128228">+212668128228</a></div><div style="margin-top:10px">🗺 <a href="https://www.google.com/maps/place/Avocat+Mr+Rachid+Fijahi/data=!4m7!3m6!1s0xda6053d57338cfb:0x349c07e787eb1393!8m2!3d32.9980987!4d-7.6177025!16s%2Fg%2F11hzd0cpqw!19sChIJ-4wzVz0Fpg0RkxPrh-cHnDQ" target="_blank" rel="noopener">Google Maps</a></div><a class="btn" href="https://wa.me/212668128228?text=Bonjour,%20je%20voudrais%20plus%20d&#x27;informations." target="_blank" rel="noopener">WhatsApp</a></div><div class="box" data-reveal><b>Message</b><div style="margin-top:8px;color:var(--mut);line-height:1.8">Décrivez votre situation: objectif, délais, contexte. Réponse rapide.</div><a class="btn" href="https://wa.me/212668128228?text=Bonjour,%20je%20voudrais%20plus%20d&#x27;informations." target="_blank" rel="noopener">Écrire</a></div></div></div></section><footer style="padding:34px 6vw;color:var(--mut);border-top:1px solid var(--line)"><div class="wrap">© 2026 Avocat Mr Rachid Fijahi</div></footer><script>
-(function(){
-  try{
-    // Only enable JS-scoped animations if this script runs correctly.
-    // If anything throws later, we remove the class so the page stays readable.
-    document.documentElement.classList.add('js');
-
-    const q = (s,el=document)=>el.querySelector(s);
-    const qa = (s,el=document)=>Array.from(el.querySelectorAll(s));
-
-    // Mobile nav
-    const burger = q('[data-burger]');
-    const nav = q('[data-nav]');
-    if(burger && nav){
-      burger.addEventListener('click', ()=>{
-        nav.classList.toggle('open');
-        burger.setAttribute('aria-expanded', nav.classList.contains('open') ? 'true':'false');
-      });
-      qa('a[href^="#"]', nav).forEach(a=>a.addEventListener('click', ()=>{
-        nav.classList.remove('open');
-        burger.setAttribute('aria-expanded','false');
-      }));
-    }
-
-    // Reveal on scroll (safe fallback if IntersectionObserver isn't available)
-    const reveals = qa('[data-reveal]');
-    if(reveals.length){
-      if('IntersectionObserver' in window){
-        const io = new IntersectionObserver((entries)=>{
-          entries.forEach(e=>{ if(e.isIntersecting) e.target.classList.add('in'); });
-        }, {threshold: 0.12});
-        reveals.forEach(el=>io.observe(el));
-      }else{
-        reveals.forEach(el=>el.classList.add('in'));
-      }
-    }
-
-    // Accordions
-    qa('[data-acc]').forEach(acc=>{
-      acc.addEventListener('click', ()=>{
-        const item = acc.closest('[data-acc-item]');
-        const opened = item.classList.toggle('open');
-        const panel = q('[data-acc-panel]', item);
-        if(panel){ panel.style.maxHeight = opened ? panel.scrollHeight+'px' : '0px'; }
-      });
-    });
-
-    // Tabs
-    qa('[data-tabs]').forEach(root=>{
-      const btns = qa('[data-tab]', root);
-      const panes = qa('[data-pane]', root);
-      const activate = (id)=>{
-        btns.forEach(b=>b.classList.toggle('on', b.getAttribute('data-tab')===id));
-        panes.forEach(p=>p.classList.toggle('on', p.getAttribute('data-pane')===id));
-      };
-      btns.forEach(b=>b.addEventListener('click', ()=>activate(b.getAttribute('data-tab'))));
-      if(btns[0]) activate(btns[0].getAttribute('data-tab'));
-    });
-
-    // Lightbox
-    const lb = q('#lb');
-    const lbImg = q('#lb img');
-    const lbClose = q('#lb button');
-    if(lb && lbImg){
-      qa('[data-lb]').forEach(el=>{
-        el.addEventListener('click', ()=>{
-          const im = el.querySelector('img');
-          const src = (im && (im.currentSrc || im.src)) || el.getAttribute('data-lb');
-          if(!src) return;
-          lbImg.src = src;
-          lb.classList.add('on');
-        });
-      });
-      const close = ()=>{ lb.classList.remove('on'); lbImg.src=''; };
-      if(lbClose) lbClose.addEventListener('click', close);
-      lb.addEventListener('click', (e)=>{ if(e.target===lb) close(); });
-      document.addEventListener('keydown', (e)=>{ if(e.key==='Escape') close(); });
-    }
-
-    // Image fallback (when a remote image is blocked/expired)
-    // Supports multiple fallbacks via: data-fb="url1|url2"
-    qa('img[data-fb]').forEach(img=>{
-      const raw = (img.getAttribute('data-fb')||'').trim();
-      if(!raw) return;
-      const list = raw.split('|').map(s=>s.trim()).filter(Boolean);
-      if(!list.length) return;
-      img.addEventListener('error', ()=>{
-        let i = parseInt(img.getAttribute('data-fbi')||'0', 10);
-        while(i < list.length && (!list[i] || list[i] === img.getAttribute('src'))){ i++; }
-        if(i >= list.length) return;
-        img.setAttribute('data-fbi', String(i+1));
-        img.src = list[i];
-      });
-    });
-
-    // Header shadow on scroll
-    const header = q('header');
-    if(header){
-      const onScroll = ()=>header.classList.toggle('sc', window.scrollY>8);
-      window.addEventListener('scroll', onScroll, {passive:true});
-      onScroll();
-    }
-  }catch(e){
-    try{ document.documentElement.classList.remove('js'); }catch(_e){}
+</style>
+</head>
+<body>
+<nav id='main-nav'><div class='nav-logo'><span>A</span>M Avocat</div><div class='nav-links'><a href='#services'>Services</a><a href='#temos'>T&#233;moignages</a><a href='#contact'>Contact</a><button class='nav-cta' onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Devis gratuit</button></div></nav>
+<section class='hero'><div class='hero-img'><img src='https://lh3.googleusercontent.com/gps-cs-s/AHVAwep9SEMPoa8BACMQHhYSdh9eLHtHgve1mW1xiORrvLWy0ZdVypx98vgMaJDO_Lp1lZgExEpPwFxqYED0FiJoVJ-Buil-_YfxUDb5Mg6XQ0NigfLUmyXG9Nx8LlDapCK9L9Bfpfqx9SCTclvN=w1200-h800-p-k-no' alt='Avocat Mr Rachid Fijahi' loading='eager' onerror="if(!this.dataset.fallback){this.dataset.fallback='1';this.src='https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?w=1400&q=85&auto=format&fit=crop';}"/></div><div class='hero-content'><div class='eyebrow'>AVOCAT &bull; SETTAT</div><h1>Avocat Mr Rachid Fijahi<br><em>L&#39;excellence ? votre service</em></h1><p class='hero-sub'>R?f?rence avocat ? Settat</p><div class='hero-btns'><button class='btn-primary' onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">&#128222; Nous contacter</button><button class='btn-secondary' onclick="document.getElementById('services').scrollIntoView({behavior:'smooth'})">Nos services</button></div></div></section>
+<div class='ticker-wrap'><div class='ticker-inner'><span>Avocat Mr Rachid Fijahi</span><span>&loz;</span><span>Excellence</span><span>&loz;</span><span>Settat</span><span>&loz;</span><span>Avocat Mr Rachid Fijahi</span><span>&loz;</span><span>Excellence</span><span>&loz;</span><span>Settat</span><span>&loz;</span><span>Avocat Mr Rachid Fijahi</span><span>&loz;</span><span>Excellence</span><span>&loz;</span><span>Settat</span><span>&loz;</span><span>Avocat Mr Rachid Fijahi</span><span>&loz;</span><span>Excellence</span><span>&loz;</span><span>Settat</span><span>&loz;</span><span>Avocat Mr Rachid Fijahi</span><span>&loz;</span><span>Excellence</span><span>&loz;</span><span>Settat</span><span>&loz;</span><span>Avocat Mr Rachid Fijahi</span><span>&loz;</span><span>Excellence</span><span>&loz;</span><span>Settat</span><span>&loz;</span></div></div>
+<section id='services' class='services'><div class='sec-head'><div><div class='sec-label' data-reveal>Nos prestations</div><h2 class='sec-title' data-reveal>Ce que nous faisons</h2></div><button class='nav-cta' onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Demander un devis</button></div><div class='svc-item' data-service-card><div class='svc-n'>01</div><div class='svc-body'><h3>Droit des affaires</h3><p>Prestation claire, bien expliquée et adaptée aux attentes réelles à Settat.</p><span class='svc-p'>Sur devis</span></div></div><div class='svc-item' data-service-card><div class='svc-n'>02</div><div class='svc-body'><h3>Droit de la famille</h3><p>Prestation claire, bien expliquée et adaptée aux attentes réelles à Settat.</p><span class='svc-p'>Sur devis</span></div></div><div class='svc-item' data-service-card><div class='svc-n'>03</div><div class='svc-body'><h3>Droit immobilier</h3><p>Prestation claire, bien expliquée et adaptée aux attentes réelles à Settat.</p><span class='svc-p'>Sur devis</span></div></div><div class='svc-item' data-service-card><div class='svc-n'>04</div><div class='svc-body'><h3>Droit pénal</h3><p>Prestation claire, bien expliquée et adaptée aux attentes réelles à Settat.</p><span class='svc-p'>Sur devis</span></div></div><div class='svc-item' data-service-card><div class='svc-n'>05</div><div class='svc-body'><h3>Conseil juridique</h3><p>Prestation claire, bien expliquée et adaptée aux attentes réelles à Settat.</p><span class='svc-p'>Sur devis</span></div></div><div class='svc-item' data-service-card><div class='svc-n'>06</div><div class='svc-body'><h3>Rédaction contrats</h3><p>Prestation claire, bien expliquée et adaptée aux attentes réelles à Settat.</p><span class='svc-p'>Sur devis</span></div></div></section>
+<div class='stats-band' data-reveal><div class='stat-item' data-stat><div class='stat-v'>10+</div><div class='stat-l'>Annees d&#39;experience</div></div><div class='stat-item' data-stat><div class='stat-v'>7+</div><div class='stat-l'>Demandes traitees</div></div><div class='stat-item' data-stat><div class='stat-v'>4.4/5</div><div class='stat-l'>Note moyenne</div></div><div class='stat-item' data-stat><div class='stat-v'>48h</div><div class='stat-l'>Mise en ligne</div></div></div>
+<section id='temos' class='temos'><div class='sec-label' data-reveal>T&#233;moignages clients</div><h2 class='sec-title' data-reveal>Ils nous font confiance</h2><div class='temo-grid'><div class='temo-card' data-testimonial><div class='temo-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Le site explique tout en quelques secondes, c&#39;est net et rassurant.&rdquo;</p><div class='temo-auth'>Fatima B. &mdash; Settat</div></div><div class='temo-card' data-testimonial><div class='temo-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;On comprend l&#39;offre, on trouve le contact vite, et ?a donne envie d&#39;appeler.&rdquo;</p><div class='temo-auth'>Mohammed K. &mdash; Settat</div></div><div class='temo-card' data-testimonial><div class='temo-stars'>&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Le rendu fait s?rieux, premium et vraiment adapt? au business.&rdquo;</p><div class='temo-auth'>Nadia S. &mdash; Settat</div></div></div></section>
+<section class='ws-faq-block' style='padding:72px 5%;background:rgba(255,255,255,0.02);display:grid;gap:20px'><div data-reveal style='display:grid;gap:10px;max-width:720px'><div style='font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;color:#0059b3'>Questions frequentes</div><h2 style='font-family:Fraunces;font-size:clamp(2rem,3.6vw,3.4rem);line-height:1;color:#ffffff'>Tout est pense pour convertir sans confusion</h2></div><div style='display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px'><article data-reveal style='padding:24px;border-radius:22px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,.08);display:grid;gap:10px'><div style='font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#0059b3'>FAQ</div><h3 style='font-size:1.05rem;line-height:1.35;color:#ffffff'>Quel delai pour lancer le projet ?</h3><p style='line-height:1.85;color:rgba(255,255,255,.72)'>Le cadrage se fait rapidement puis la mise en ligne arrive des que les contenus cles sont valides.</p></article><article data-reveal style='padding:24px;border-radius:22px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,.08);display:grid;gap:10px'><div style='font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#0059b3'>FAQ</div><h3 style='font-size:1.05rem;line-height:1.35;color:#ffffff'>Comment vous contacter facilement ?</h3><p style='line-height:1.85;color:rgba(255,255,255,.72)'>Le bouton WhatsApp et le formulaire restent visibles pour eviter toute friction sur Settat.</p></article><article data-reveal style='padding:24px;border-radius:22px;background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,.08);display:grid;gap:10px'><div style='font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:#0059b3'>FAQ</div><h3 style='font-size:1.05rem;line-height:1.35;color:#ffffff'>Le site est-il vraiment personnalise ?</h3><p style='line-height:1.85;color:rgba(255,255,255,.72)'>Oui, la palette, la structure et le texte suivent le business, la niche et le contexte local plutot qu un modele fige.</p></article></div></section><section class='cta-band'><div class='cta-text' data-reveal>Pr&#234;t &#224; d&#233;marrer<br>votre <em>projet</em>&nbsp;?</div><div class='cta-info'><div class='cta-tel'>06 68 12 82 28</div><div class='cta-addr'>Rue lala aicha, N39 39Rue lala aicha, Settat 26000</div><button class='nav-cta' onclick="document.getElementById('contact').scrollIntoView({behavior:'smooth'})">Prendre contact &#8594;</button></div></section>
+<section id='contact' class='contact'><div class='sec-label' data-reveal>Contact</div><h2 class='sec-title' data-reveal>Parlons de votre projet</h2><form class='contact-form lead-form' onsubmit='return submitLead(event)'><input type='hidden' name='business' value='Avocat Mr Rachid Fijahi'><input class='form-inp' type='text' name='name' placeholder='Votre nom' required><input class='form-inp' type='tel' name='phone' placeholder='Telephone' required><input class='form-inp form-full' type='email' name='email' placeholder='Email'><textarea class='form-inp form-full' name='message' rows='4' placeholder='Votre message'></textarea><button type='submit' class='btn-primary' data-cta style='justify-self:start'>Envoyer &#8594;</button></form></section>
+<section class='contact-map'><div class='map-wrap'><iframe title='Google Maps' loading='lazy' src='https://www.google.com/maps?q=Rue+lala+aicha,+N39+39Rue+lala+aicha,+Settat+26000&output=embed' style='width:100%;min-height:320px;border:0;border-radius:18px'></iframe></div></section><footer><div><div class='footer-brand'>Avocat Mr Rachid Fijahi</div><div class='footer-desc'>Expert avocat ? Settat</div></div><div><h4>Services</h4><a href='#services'>Droit des affaires</a><a href='#services'>Droit de la famille</a><a href='#services'>Droit immobilier</a><a href='#services'>Droit pénal</a></div><div><h4>Contact</h4><a href='tel:06 68 12 82 28'>06 68 12 82 28</a><a href='#'>Settat, Maroc</a></div><div><h4>Navigation</h4><a href='#services'>Services</a><a href='#temos'>Avis</a><a href='#contact'>Contact</a></div><div class='footer-copy'><span>&copy; 2026 Avocat Mr Rachid Fijahi &mdash; WebStudio Maroc</span><span>Avocat &#224; Settat</span></div></footer>
+<a href='https://wa.me/212668128228?text=Bonjour%20Avocat Mr Rachid Fijahi' class='wa-btn' target='_blank' aria-label='WhatsApp'><svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+<script>
+var WS_IMG_FALLBACK='https://images.unsplash.com/photo-1497366216548-37526070297c?w=1400&q=85&auto=format&fit=crop';
+window.wsImgFallback=function(img){
+  if(!img || img.dataset.wsFallback==='1') return;
+  img.dataset.wsFallback='1';
+  img.src = WS_IMG_FALLBACK;
+};
+document.querySelectorAll('img').forEach(function(img){
+  img.addEventListener('error', function(){ window.wsImgFallback(img); });
+});
+window.addEventListener('scroll',function(){
+  var nav=document.getElementById('main-nav');
+  if(nav) nav.classList.toggle('scrolled',window.scrollY>60);
+});
+window.addEventListener('load',function(){
+  var loader=document.getElementById('ws-loader');
+  if(loader){
+    loader.classList.add('hidden');
+    setTimeout(function(){ try{loader.remove();}catch(e){} }, 380);
   }
-})();
-</script></body></html>
+  var forms=document.querySelectorAll('form.contact-form,form.lead-form,form.lx-form');
+  forms.forEach(function(form){
+    if(form.dataset.wsBound==='1') return;
+    form.dataset.wsBound='1';
+    form.addEventListener('submit', function(ev){ return submitLead(ev); });
+  });
+});
+var io=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting){
+      e.target.style.opacity='1';
+      e.target.style.transform='translateY(0)';
+    }
+  });
+},{threshold:0.1});
+document.querySelectorAll('[data-reveal]').forEach(function(el){
+  el.style.opacity='0';
+  el.style.transform='translateY(24px)';
+  el.style.transition='opacity 0.6s ease, transform 0.6s ease';
+  io.observe(el);
+});
+window.submitLead=function(ev){
+  ev.preventDefault();
+  var form=ev.target;
+  var fd=new FormData(form);
+  var obj=Object.fromEntries(fd.entries());
+  fetch('/lead-capture',{
+    method:'POST',
+    headers:{'Content-Type':'application/json'},
+    body:JSON.stringify(obj)
+  }).then(function(r){
+    if(r.ok){ form.reset(); alert('Message envoye. Merci.'); }
+    else { throw new Error('lead'); }
+  }).catch(function(){
+    var wa=(document.querySelector('.wa-btn')||{}).href;
+    if(wa){ window.open(wa,'_blank'); }
+  });
+  return false;
+};
+</script>
+</body></html>
